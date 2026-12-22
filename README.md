@@ -3,16 +3,10 @@
 ### I’m a software developer and math enthusiast passionate about making things work behind the scenes. I believe scalability is a pillar of high-quality software development and always strive to incorporate it into my work.
 
 ## 👨‍💻 About me
-- 🎓 **Computer Science Co-op Student**  
-- 👨‍💻 **Software Developer**
-- 📚 **Math Tutor**  
+- 🎓 **Computer Science Grad**  
+- 👨‍💻 **Software Engineer**
 - 🏂 **Snowboarder**
-
-
-## 🌱 Currently learning
-- High-performance API development with Golang
-- Self-hosting and server management
-- Reverse proxy configuration
+- 🏸 **Badminton Enthusiast**
 
 ## 💡 My digital footprint
 📩 **Email:** mail@brenofaria.com  
